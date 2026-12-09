@@ -1,2 +1,0 @@
-Welcome to the QA-Repo-TOI wiki!
-[Radio oncology(#1042).csv](https://github.com/user-attachments/files/36108212/Radio.oncology.1042.csv)
